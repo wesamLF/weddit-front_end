@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+@theme {
+  --color-gray-light: #9c9894;
+  --color-gray-dark: #1f1e1e;
+  /* --color-gray-dark: #171717; */
+  --color-navy: #2A2E33;
+  --color-dark: #0E1113;
+  --color-light: #FFF7ED;
+  --color-cream: #cac4bb;
+  --color-orange: #F97316;
+  --color-dark-orange: #EA580C;
+  --color-dark-brown: #422510;
+
+  --text-mid: 18px;
+  --text-title: 24px;
+  --text-header: 30px;
+
+
+  --spacing-section-padding: 80px;
+  --spacing-main-padding: 64px;
+  --spacing-items-padding-md: 8px;
+  --spacing-content-container: 740px;
+
+
+}
+
+
+body{
+  background-color: #171717;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Edge */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  /* IE 10+ */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.sider-item {
+  @apply border-b border-dark-brown py-items-padding-md me-6
+}
+
+.active-sider-item {
+  @apply bg-orange text-light border-b border-dark-brown p-items-padding-md
+}
+
+.active-link {
+  @apply text-orange underline
+}
