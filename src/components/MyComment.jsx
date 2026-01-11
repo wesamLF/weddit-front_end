@@ -12,7 +12,7 @@ const MyComment = ({ comment }) => {
       <div className="flex items-center gap-2 mb-2 text-sm">
         <div className="w-6 h-6 bg-white rounded-full" />
         <Link
-          to={`/user/${comment?.ownerUsername}/posts`}
+          to={`/${comment?.ownerUsername}/posts`}
           className="font-medium text-orange"
         >
           @{comment?.ownerUsername}

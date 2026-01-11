@@ -26,7 +26,7 @@ const Post = ({ postData }) => {
                 <div>
 
                     <h1 className='w-full text-title font-bold whitespace-normal break-all'>{postData.title} </h1>
-                    <p className='text-base text-cream'>{postData?.desc} stData?.de stData?.destData?.destData?.de stData?.destData?.destData?.de stData?.de</p>
+                    <p className='text-base text-cream'>{postData?.desc}</p>
                 </div>
             </Link>
         </div >

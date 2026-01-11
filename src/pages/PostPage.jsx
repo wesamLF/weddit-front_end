@@ -39,7 +39,7 @@ const PostPage = ({ }) => {
         <div className="flex items-center gap-2 text-sm ">
           <div className="w-8 h-8 bg-white rounded-full" />
           <Link
-            to={`/user/${post?.data?.ownerUsername}/posts`}
+            to={`/${post?.data?.ownerUsername}/posts`}
             className="font-medium"
           >
             @{post?.data?.ownerUsername}
