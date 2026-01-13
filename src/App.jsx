@@ -21,8 +21,8 @@ function App() {
 
   return (
     <>
-      <Toaster position="top-right" toastOptions={{
-        duration: 4000,
+      <Toaster position="bottom-right" toastOptions={{
+        duration: 2000,
         style: {
           background: "#1f1e1e",
           color: "#F9FAFB",

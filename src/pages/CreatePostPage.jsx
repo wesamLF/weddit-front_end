@@ -109,7 +109,7 @@ const CreatePostPage = () => {
                         {isPending ? "Creating Post..." : "Post"}
                     </button>
                     {isError ? <p className='text-red-500'>
-                        Wrong username or password</p> : <></>}
+                        Error somthing went wrong, please try to logout and login.</p> : <></>}
 
                 </form>
 
